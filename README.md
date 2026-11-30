@@ -11,6 +11,10 @@
 
 ## Obaveštenja 
 
+**[30.11.2026.] Rezultati: I kolokvijum**  
+[Rezultati](https://docs.google.com/spreadsheets/d/e/2PACX-1vRfU4uB12x9uumTNQfpeRIL1SZR7AKINCGTzmIhE_hFMFM1rvRejk76NogsafRJWQ/pubhtml)  
+Uvid u terminu predavanja i vežbi u trenutnoj nastavnoj sedmici.  
+
 **[19.11.2026.] I kolokvijum**  
 Molimo vas da se prijavite za izlazak na kolokvijum preko sledećeg [formulara](https://forms.gle/zVj4u6aoDydkr8Bj9). 
 Prijava će biti otvorena do srede 25.11. u 18:00.  
